@@ -48,6 +48,9 @@ namespace PRADOiOSInterface {
 		private static extern IntPtr PradoGetSDKVersion();
 
 		[DllImport("__Internal")]
+		private static extern IntPtr PradoGetPlayerVersion();
+
+		[DllImport("__Internal")]
 		private static extern void PradoLoadInterstitialAd();
 		
 		[DllImport("__Internal")]
@@ -171,7 +174,13 @@ namespace PRADOiOSInterface {
     		string version = Marshal.PtrToStringAnsi(versionPtr);
 			return version;
 		}
-		
+
+		public string getPlayerVersion()
+		{
+			IntPtr ptr = PradoGetPlayerVersion();
+			return ptr == IntPtr.Zero ? "" : (Marshal.PtrToStringAnsi(ptr) ?? "");
+		}
+
 		public void init(string developerID, string securityToken,string pluginVersion)
 		{			
 			PradoInit(developerID,securityToken,delegateMessageReceived,pluginVersion);			
