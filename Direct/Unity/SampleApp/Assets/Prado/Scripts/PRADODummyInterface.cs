@@ -40,6 +40,11 @@ namespace PRADODummyInterface
 			return "";
 		}
 
+		public string getPlayerVersion()
+		{
+			return "";
+		}
+
 		public void loadBanner (bool autoShow, int position)
 		{
 			DebugLog ( "loadBanner, autoShow=" + autoShow + ", position=" + position );

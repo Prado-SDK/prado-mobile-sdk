@@ -121,7 +121,7 @@ namespace PradoSDK
 		static private bool initFlag = false;
 		static private bool mPause = false;
 
-		static private string PLUGIN_VERSION = "10.0.0";
+		static private string PLUGIN_VERSION = "11.0.0";
 
 		private static Prado instance;
 		public static Prado Instance
@@ -169,9 +169,19 @@ namespace PradoSDK
 			return pradoin.isInitialised ( );
 		}
 
-		public static string getSdkVersion() 
+		public static string getSdkVersion()
 		{
 			return pradoin.getSdkVersion();
+		}
+
+		public static string getPlayerVersion()
+		{
+			return pradoin.getPlayerVersion();
+		}
+
+		public static string getPluginVersion()
+		{
+			return PLUGIN_VERSION;
 		}
 
 		//Basic function creation function.

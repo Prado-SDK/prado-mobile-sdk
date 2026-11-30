@@ -3,7 +3,6 @@ using PRADONativeInterface;
 using System.Runtime.InteropServices;
 using System.Collections;
 using UnityEngine; 
-using UnityEngine.UI;
 
 namespace PRADOAndroidInterface {
 #if UNITY_ANDROID
@@ -52,7 +51,14 @@ namespace PRADOAndroidInterface {
 			}
 
 			return pradoBridgeObject.Call<string>("getSDKVersion");
-			
+		}
+
+		public string getPlayerVersion(){
+			if (pradoBridgeObject == null) {
+				return "";
+			}
+
+			return pradoBridgeObject.Call<string>("getPlayerVersion");
 		}
 			
 		
