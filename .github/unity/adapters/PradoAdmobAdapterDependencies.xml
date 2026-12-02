@@ -6,11 +6,9 @@
       </repositories>
     </androidPackage>
   </androidPackages>
-  <iosPods>
-    <iosPod name="PradoAdmobAdapter" version="3.0.0">
-      <sources>
-        <source>https://github.com/CocoaPods/Specs</source>
-      </sources>
-    </iosPod>
-  </iosPods>
+  <remoteSwiftPackages>
+    <remoteSwiftPackage url="https://github.com/Prado-SDK/prado-admob-adapter-swift-package.git" version="3.0.0">
+      <swiftPackage name="PradoAdmobAdapter"/>
+    </remoteSwiftPackage>
+  </remoteSwiftPackages>
 </dependencies>
