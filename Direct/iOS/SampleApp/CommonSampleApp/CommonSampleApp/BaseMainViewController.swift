@@ -7,7 +7,6 @@
 
 import UIKit
 import MessageUI
-import PradoSDK
 
 @objc public class BaseMainViewController: UIViewController, MFMailComposeViewControllerDelegate {
     

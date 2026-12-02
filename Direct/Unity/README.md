@@ -10,6 +10,12 @@ If you don't have the [External Dependency Manager](https://github.com/googlesam
 
 Download and import [PradoUnityPlugin.unitypackage](/Direct/Unity/PradoUnityPlugin.unitypackage) into your project's Asset Folder.
 
+## Sample App
+
+The [SampleApp](/Direct/Unity/SampleApp) project (Unity 2021.3) holds only the sample's own scenes and scripts, so it reports compile errors until the plugin is in: when Unity offers Safe Mode on first open, choose **Ignore**. Then import:
+1. The [External Dependency Manager](https://github.com/googlesamples/unity-jar-resolver/releases), version 1.2.187 or later.
+2. [PradoUnityPlugin.unitypackage](/Direct/Unity/PradoUnityPlugin.unitypackage).
+
 ## Using the SDK
 
 See full usage example on our [Sample app Main scene script](/Direct/Unity/SampleApp/Assets/Scenes/MainCode.cs)
