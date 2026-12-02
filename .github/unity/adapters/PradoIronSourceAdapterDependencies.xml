@@ -8,7 +8,7 @@
   </androidPackages>
   <remoteSwiftPackages>
     <remoteSwiftPackage url="https://github.com/Prado-SDK/prado-levelplay-adapter-swift-package.git" version="3.0.0">
-      <swiftPackage name="PradoIronSourceAdapter" replacesPod="PradoIronSourceAdapter"/>
+      <swiftPackage name="PradoIronSourceAdapter"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
 </dependencies>
