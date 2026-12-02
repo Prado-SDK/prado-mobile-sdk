@@ -10,15 +10,13 @@ Check out the [Max Mediation Documentation](https://dash.applovin.com/documentat
 
 ## Integration Steps:
 
-To add the adapter to your project with CocoaPods:
-```
-pod 'PradoApplovinAdapter', '3.0.0'
-```
-
-To add it with Swift Package Manager, open **File > Add Package Dependencies…** in Xcode, enter the package URL below, set the dependency rule to **Exact Version** `3.0.0`, and add the `PradoApplovinAdapter` product to your app target:
+Add the adapter with Swift Package Manager: open **File > Add Package Dependencies…** in Xcode, enter the package URL below, set the dependency rule to **Exact Version** `3.0.0`, and add the `PradoApplovinAdapter` product to your app target:
 ```
 https://github.com/Prado-SDK/prado-applovin-adapter-swift-package
 ```
+
+The last Prado Applovin Adapter version on CocoaPods is 3.0.0; move to Swift Package Manager to get later versions.
+
 ## iOS SKAdNetwork Support
 
 Please make sure to include the Prado ad network ID in your app property list file (Info.plist):
