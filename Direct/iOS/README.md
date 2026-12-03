@@ -8,12 +8,7 @@ Prado SDK is written in Objective-C and Swift.
 
 ## Getting Started
 
-Add the following line to your Podfile:
-```
-pod 'PradoSDK', '11.0.0'
-```
-
-To add it with Swift Package Manager, open **File > Add Package Dependencies…** in Xcode, enter the package URL below, set the dependency rule to **Exact Version** `11.0.0`, and add the `PradoSDK` product to your app target:
+Add the Prado SDK with Swift Package Manager: open **File > Add Package Dependencies…** in Xcode, enter the package URL below, set the dependency rule to **Exact Version** `11.0.0`, and add the `PradoSDK` product to your app target:
 ```
 https://github.com/Prado-SDK/prado-sdk-swift-package
 ```

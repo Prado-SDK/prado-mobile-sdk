@@ -4,6 +4,7 @@
 ## 11.0.0 - Nov 26, 2026
 - Requires iOS 14.0 or higher and Xcode 26.2 or higher
 - Add `Prado.setVerboseLogging(_:)` (`[Prado setVerboseLogging:]`) to turn detailed SDK logs on while integrating
+- Distributed through Swift Package Manager
 
 
 

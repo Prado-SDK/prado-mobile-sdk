@@ -7,6 +7,7 @@
 * Add `Prado.getPlayerVersion()` and `Prado.getPluginVersion()`
 * The plugin no longer needs `com.unity.ugui`
 * The 3.0.0 mediation adapters require plugin 11.x
+* The iOS SDK is distributed through Swift Package Manager
 
 ## 10.0.1 - Nov 30, 2025
 

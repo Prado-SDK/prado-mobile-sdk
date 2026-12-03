@@ -10,12 +10,7 @@ Check out the [ironSource Integration Documentation](https://developers.is.com/i
 
 ## Integration Steps:
 
-To add Prado ironSource Adapter to your project with CocoaPods:
-```
-pod 'PradoIronSourceAdapter', '{{VERSION}}'
-```
-
-To add it with Swift Package Manager, open **File > Add Package Dependencies…** in Xcode, enter the package URL below, set the dependency rule to **Exact Version** `{{VERSION}}`, and add the `PradoIronSourceAdapter` product to your app target:
+Add the Prado ironSource Adapter with Swift Package Manager: open **File > Add Package Dependencies…** in Xcode, enter the package URL below, set the dependency rule to **Exact Version** `{{VERSION}}`, and add the `PradoIronSourceAdapter` product to your app target:
 ```
 https://github.com/Prado-SDK/prado-levelplay-adapter-swift-package
 ```

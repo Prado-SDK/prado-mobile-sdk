@@ -1,11 +1,19 @@
 # Prado AdMob Adapter Unity Package
 
-The Prado Admob Adapter was built and tested with Google Mobile Ads Unity Plugin v8.5.1<BR>
+On iOS the Prado Admob Adapter needs Google Mobile Ads Unity Plugin 11.7.0 or later, see [iOS: Swift Package Manager](#ios-swift-package-manager).<BR>
 Check out the [AdMob Unity Plugin Documentation](https://developers.google.com/admob/unity/start) for app level integration.
 
 ## Integration Steps:
 
 Download and import [PradoAdmobAdapter.unitypackage](/Mediation/AdMob%20Adapter/Unity/PradoAdmobAdapter.unitypackage) into your project's Asset Folder.
+
+## iOS: Swift Package Manager
+
+On iOS the Prado SDK and the Prado Admob Adapter are Swift packages, so the Google Mobile Ads SDK has to come as one too:
+- Google Mobile Ads Unity Plugin 11.7.0 or later, which declares the Google Mobile Ads SDK as a Swift package.
+- External Dependency Manager for Unity (EDM4U) 1.2.189 or later, with its Swift Package Manager setting on (the default). See [Getting Started](/Direct/Unity#getting-started) of the Prado Unity Plugin.
+
+With an older Google Mobile Ads Unity Plugin, which declares the Google Mobile Ads SDK as a CocoaPod, update it.
 
 ## iOS integration
 
