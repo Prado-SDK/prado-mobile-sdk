@@ -7,6 +7,7 @@
 * Add `Prado.getPlayerVersion()` and `Prado.getPluginVersion()`
 * The plugin no longer needs `com.unity.ugui`
 * The 3.0.0 mediation adapters require plugin 11.x
+* The last packages on CocoaPods, for projects that keep External Dependency Manager's Swift Package Manager setting off: [Prado Unity Plugin 11.0.0](https://github.com/Prado-SDK/prado-mobile-sdk/blob/ad802cea3b8077d3c7ec92fb98a4af37db8fecb4/Direct/Unity/PradoUnityPlugin.unitypackage), [Prado Admob Adapter 3.0.0](https://github.com/Prado-SDK/prado-mobile-sdk/blob/ad802cea3b8077d3c7ec92fb98a4af37db8fecb4/Mediation/AdMob%20Adapter/Unity/PradoAdmobAdapter.unitypackage), [Prado Applovin Max Adapter 3.0.0](https://github.com/Prado-SDK/prado-mobile-sdk/blob/ad802cea3b8077d3c7ec92fb98a4af37db8fecb4/Mediation/AppLovin%20Max%20Adapter/Unity/PradoApplovinAdapter.unitypackage), [Prado ironSource Adapter 3.0.0](https://github.com/Prado-SDK/prado-mobile-sdk/blob/ad802cea3b8077d3c7ec92fb98a4af37db8fecb4/Mediation/IronSource%20LevelPlay%20Adapter/Unity/PradoIronSourceAdapter.unitypackage). Later versions are Swift packages only
 
 ## 10.0.1 - Nov 30, 2025
 
