@@ -14,8 +14,6 @@ Add the Prado Admob Adapter with Swift Package Manager: open **File > Add Packag
 https://github.com/Prado-SDK/prado-admob-adapter-swift-package
 ```
 
-The last Prado Admob Adapter version on CocoaPods is 3.0.0; move to Swift Package Manager to get later versions.
-
 Follow instructions on how to [Set Up Custom Events](https://developers.google.com/admob/ios/custom-events/setup#create) on the AdMob dashboard and set up Prado's adapter class:
 
 - Set the following full path in the `Class Name` field: </br>

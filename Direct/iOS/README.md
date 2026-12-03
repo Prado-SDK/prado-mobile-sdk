@@ -13,8 +13,6 @@ Add the Prado SDK with Swift Package Manager: open **File > Add Package Dependen
 https://github.com/Prado-SDK/prado-sdk-swift-package
 ```
 
-The last Prado SDK version on CocoaPods is 11.0.0; move to Swift Package Manager to get later versions.
-
 ## API Usage and Sample App
 
 See the following API integration documents:
